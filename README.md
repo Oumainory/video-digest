@@ -159,7 +159,7 @@ engine-src/
 
 ## 许可证与致谢
 
-本项目原创代码和修改部分使用 MIT License，版权归 Oumainory。项目借鉴了：
+本项目原创代码和修改部分使用 MIT + NO CLAUDE License (MITNC-1.0)，版权归 Oumainory。第三方组件仍按其各自原始许可证授权，详见 THIRD-PARTY-NOTICES。项目借鉴了：
 
 - [youtube-digest](https://github.com/zarazhangrui/youtube-digest)，MIT，Copyright (c) 2026 Zara Zhang；
 - [biuworks/bilibili-digest](https://github.com/biuworks/bilibili-digest)，MIT，Copyright (c) 2026 k1234567；

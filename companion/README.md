@@ -71,4 +71,4 @@ npm run dist --prefix companion
 
 ## 许可证
 
-伴生程序的原创代码使用仓库根目录的 MIT License。第三方引擎、模型、FFmpeg 和运行时的许可证必须随发布包放在可访问的许可证目录中，具体清单见仓库根目录的 `THIRD-PARTY-NOTICES`。
+伴生程序的原创代码使用仓库根目录的 MIT + NO CLAUDE License (MITNC-1.0)。第三方引擎、模型、FFmpeg 和运行时的许可证必须随发布包放在可访问的许可证目录中，具体清单见仓库根目录的 `THIRD-PARTY-NOTICES`。
